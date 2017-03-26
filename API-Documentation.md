@@ -1,5 +1,3 @@
-# API Documentation
-
 ```
 // Initializes and validates the configuration for the arguments provided
 // No return value. Can throw.
